@@ -1,0 +1,14 @@
+os dejo unos enlaces que use para las practicas de comandos
+
+PRIMERA PRÁCTICA
+https://www.freecodecamp.org/espanol/news/el-comando-linux-ls-como-listar-archivos-en-un-directorio-indicadores-de-opcion/
+https://github.com/gvm92/Ejercicios-comandos-linux
+https://atareao.es/tutorial/terminal/comodines-y-expresiones-regulares/
+https://eltallerdelbit.com/ls-linux/
+
+SEGUNDA PRÁCTICA
+https://www.todavianose.com/crear-usuario-en-linux-y-asignarle-un-directorio/
+https://www.zeppelinux.es/comando-chage-cuentas-de-usuarios-y-sus-contrasenas/
+https://web.mit.edu/rhel-doc/3/rhel-sag-es-3/s1-users-cmd-line.html
+https://eltallerdelbit.com/usuarios-grupos-linux/
+https://www.hostinger.com.ar/tutoriales/cambiar-permisos-y-propietarios-linux-linea-de-comandos/
